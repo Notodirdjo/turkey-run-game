@@ -1,16 +1,20 @@
-# Tom's Great Escape — a Thanksgiving breakout
+# turkey-run-game
 
-A complete turkey escape game that runs offline in a desktop browser from
-its own static files. Tom the turkey has to outrun Farmer Silas through a
-farmyard at dusk: jump the hay bales, fences and pumpkins, leap the hot
-oven, slide under the swinging carving knife, grab corn to score — and to
-slow Silas down — and reach the farm gate 1,000 metres away to be pardoned.
-Three stumbles and Silas catches him. Dinner is served.
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Notodirdjo/turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Notodirdjo/turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+Tom's Great Escape — a complete turkey escape game that runs offline in a desktop browser from its own static files. Tom the turkey has to outrun Farmer Silas through a farmyard at dusk: jump the hay bales, fences and pumpkins, leap the hot oven, slide under the swinging carving knife, grab corn to score — and to slow Silas down — and reach the farm gate 1,000 metres away to be pardoned. Three stumbles and Silas catches him. Dinner is served.
+
+## Run it
+
+```sh
+node main.ts
+```
 
 ## Play
 
-Open `game/index.html` in desktop Chrome (or run `node serve.ts` and open
-http://localhost:8080). No network, no build step, no install.
+Open `game/index.html` in desktop Chrome (or run `node serve.ts` and open http://localhost:8080). No network, no build step, no install.
 
 | Input | Action |
 | --- | --- |
@@ -40,18 +44,18 @@ http://localhost:8080). No network, no build step, no install.
 3. `3-danger.jpg` — one heart left, sliding under the swinging knife with Silas right behind and the oven ahead.
 4. `4-escaped.jpg` — the escaped end screen with the official turkey pardon.
 
-All four are real renders of this code, taken in headless Chrome at
-1280×800 from the staged scenes above.
+All four are real renders of this code, taken in headless Chrome at 1280×800 from the staged scenes above.
 
 ## Hand-in
 
-`main.ts` (Node 22, standard library only) copies `game/` and
-`screenshots/` to `/output` and writes `/output/dossier.json` with the
-vendored make.fun library (`vendor/makefun-game.ts`, the kit's copy,
-unchanged). Outside the grader:
+`main.ts` (Node 22, standard library only) copies `game/` and `screenshots/` to `/output` and writes `/output/dossier.json` with the vendored make.fun library (`vendor/makefun-game.ts`, the kit's copy, unchanged). Outside the grader:
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 MIT licensed. All art and sound are original, drawn and synthesized in code.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=bqq5g77j&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
